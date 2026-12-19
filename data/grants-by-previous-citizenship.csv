@@ -160,6 +160,7 @@ EU27_2020,European Union (27),2017,DK,Denmark,2142
 EU27_2020,European Union (27),2017,VE,Venezuela,2038
 EU27_2020,European Union (27),2017,ET,Ethiopia,1990
 EU27_2020,European Union (27),2017,MX,Mexico,1871
+EU27_2020,European Union (27),2017,RNC,Recognised non-citizens,1862
 EU27_2020,European Union (27),2017,TG,Togo,1822
 EU27_2020,European Union (27),2017,MG,Madagascar,1747
 EU27_2020,European Union (27),2017,SK,Slovakia,1557
@@ -355,6 +356,7 @@ EU27_2020,European Union (27),2018,MX,Mexico,1934
 EU27_2020,European Union (27),2018,HN,Honduras,1899
 EU27_2020,European Union (27),2018,MG,Madagascar,1809
 EU27_2020,European Union (27),2018,GW,Guinea-Bissau,1757
+EU27_2020,European Union (27),2018,RNC,Recognised non-citizens,1728
 EU27_2020,European Union (27),2018,GE,Georgia,1630
 EU27_2020,European Union (27),2018,ET,Ethiopia,1629
 EU27_2020,European Union (27),2018,CL,Chile,1489
@@ -547,6 +549,7 @@ EU27_2020,European Union (27),2019,FI,Finland,1962
 EU27_2020,European Union (27),2019,NP,Nepal,1788
 EU27_2020,European Union (27),2019,MG,Madagascar,1756
 EU27_2020,European Union (27),2019,GW,Guinea-Bissau,1714
+EU27_2020,European Union (27),2019,RNC,Recognised non-citizens,1646
 EU27_2020,European Union (27),2019,DK,Denmark,1638
 EU27_2020,European Union (27),2019,SK,Slovakia,1574
 EU27_2020,European Union (27),2019,CL,Chile,1495
@@ -745,6 +748,7 @@ EU27_2020,European Union (27),2020,TG,Togo,1458
 EU27_2020,European Union (27),2020,SK,Slovakia,1433
 EU27_2020,European Union (27),2020,MG,Madagascar,1306
 EU27_2020,European Union (27),2020,ST,São Tomé and Príncipe,1284
+EU27_2020,European Union (27),2020,RNC,Recognised non-citizens,1239
 EU27_2020,European Union (27),2020,SR,Suriname,1234
 EU27_2020,European Union (27),2020,UY,Uruguay,1199
 EU27_2020,European Union (27),2020,BF,Burkina Faso,1186
@@ -928,6 +932,7 @@ EU27_2020,European Union (27),2021,BE,Belgium,1308
 EU27_2020,European Union (27),2021,UY,Uruguay,1225
 EU27_2020,European Union (27),2021,BF,Burkina Faso,1221
 EU27_2020,European Union (27),2021,SD,Sudan,1175
+EU27_2020,European Union (27),2021,RNC,Recognised non-citizens,1155
 EU27_2020,European Union (27),2021,MR,Mauritania,1109
 EU27_2020,European Union (27),2021,CA,Canada,1055
 EU27_2020,European Union (27),2021,LT,Lithuania,1032
@@ -1084,6 +1089,7 @@ EU27_2020,European Union (27),2022,CA,Canada,1039
 EU27_2020,European Union (27),2022,EE,Estonia,988
 EU27_2020,European Union (27),2022,MN,Mongolia,900
 EU27_2020,European Union (27),2022,YE,Yemen,895
+EU27_2020,European Union (27),2022,RNC,Recognised non-citizens,886
 EU27_2020,European Union (27),2022,GQ,Equatorial Guinea,874
 EU27_2020,European Union (27),2022,MU,Mauritius,865
 EU27_2020,European Union (27),2022,LY,Libya,845
@@ -1216,6 +1222,7 @@ EU27_2020,European Union (27),2023,AZ,Azerbaijan,1192
 EU27_2020,European Union (27),2023,LT,Lithuania,1165
 EU27_2020,European Union (27),2023,CA,Canada,1136
 EU27_2020,European Union (27),2023,GW,Guinea-Bissau,1108
+EU27_2020,European Union (27),2023,RNC,Recognised non-citizens,1094
 EU27_2020,European Union (27),2023,CZ,Czechia,1075
 EU27_2020,European Union (27),2023,MR,Mauritania,1055
 EU27_2020,European Union (27),2023,MU,Mauritius,929
@@ -1359,6 +1366,7 @@ EU27_2020,European Union (27),2024,KE,Kenya,1134
 EU27_2020,European Union (27),2024,MR,Mauritania,1107
 EU27_2020,European Union (27),2024,BJ,Benin,1053
 EU27_2020,European Union (27),2024,LY,Libya,1052
+EU27_2020,European Union (27),2024,RNC,Recognised non-citizens,1034
 EU27_2020,European Union (27),2024,MU,Mauritius,1024
 EU27_2020,European Union (27),2024,AU,Australia,981
 EU27_2020,European Union (27),2024,MN,Mongolia,955
@@ -17953,6 +17961,7 @@ DE,Germany,2010,KW,Kuwait,1
 DE,Germany,2010,MC,Monaco,1
 DE,Germany,2010,MH,Marshall Islands,1
 DE,Germany,2010,MV,Maldives,1
+DE,Germany,2010,RNC,Recognised non-citizens,1
 DE,Germany,2010,SA,Saudi Arabia,1
 DE,Germany,2010,SB,Solomon Islands,1
 DE,Germany,2010,SC,Seychelles,1
@@ -23140,6 +23149,7 @@ EE,Estonia,2007,BY,Belarus,1
 EE,Estonia,2007,IN,India,1
 EE,Estonia,2007,LT,Lithuania,1
 EE,Estonia,2007,TR,Türkiye,1
+EE,Estonia,2008,RNC,Recognised non-citizens,1950
 EE,Estonia,2008,RU,Russia,149
 EE,Estonia,2008,UA,Ukraine,16
 EE,Estonia,2008,BY,Belarus,3
@@ -23148,6 +23158,7 @@ EE,Estonia,2008,KZ,Kazakhstan,1
 EE,Estonia,2008,LT,Lithuania,1
 EE,Estonia,2008,NG,Nigeria,1
 EE,Estonia,2008,PK,Pakistan,1
+EE,Estonia,2009,RNC,Recognised non-citizens,1556
 EE,Estonia,2009,RU,Russia,87
 EE,Estonia,2009,UA,Ukraine,20
 EE,Estonia,2009,LT,Lithuania,3
@@ -23155,6 +23166,7 @@ EE,Estonia,2009,BY,Belarus,1
 EE,Estonia,2009,GE,Georgia,1
 EE,Estonia,2009,KZ,Kazakhstan,1
 EE,Estonia,2009,PE,Peru,1
+EE,Estonia,2010,RNC,Recognised non-citizens,1080
 EE,Estonia,2010,RU,Russia,75
 EE,Estonia,2010,UA,Ukraine,16
 EE,Estonia,2010,BY,Belarus,3
@@ -23165,6 +23177,7 @@ EE,Estonia,2010,CN,China,1
 EE,Estonia,2010,KZ,Kazakhstan,1
 EE,Estonia,2010,PK,Pakistan,1
 EE,Estonia,2010,UZ,Uzbekistan,1
+EE,Estonia,2011,RNC,Recognised non-citizens,1341
 EE,Estonia,2011,RU,Russia,156
 EE,Estonia,2011,UA,Ukraine,10
 EE,Estonia,2011,KZ,Kazakhstan,3
@@ -23175,6 +23188,7 @@ EE,Estonia,2011,ES,Spain,1
 EE,Estonia,2011,ET,Ethiopia,1
 EE,Estonia,2011,GE,Georgia,1
 EE,Estonia,2011,LV,Latvia,1
+EE,Estonia,2012,RNC,Recognised non-citizens,1123
 EE,Estonia,2012,RU,Russia,173
 EE,Estonia,2012,UA,Ukraine,24
 EE,Estonia,2012,BY,Belarus,5
@@ -23187,6 +23201,7 @@ EE,Estonia,2012,LT,Lithuania,1
 EE,Estonia,2012,LV,Latvia,1
 EE,Estonia,2012,UK,United Kingdom,1
 EE,Estonia,2012,UZ,Uzbekistan,1
+EE,Estonia,2013,RNC,Recognised non-citizens,1129
 EE,Estonia,2013,RU,Russia,169
 EE,Estonia,2013,UA,Ukraine,18
 EE,Estonia,2013,AZ,Azerbaijan,3
@@ -23200,6 +23215,7 @@ EE,Estonia,2013,LT,Lithuania,1
 EE,Estonia,2013,LV,Latvia,1
 EE,Estonia,2013,PK,Pakistan,1
 EE,Estonia,2013,TJ,Tajikistan,1
+EE,Estonia,2014,RNC,Recognised non-citizens,1360
 EE,Estonia,2014,RU,Russia,205
 EE,Estonia,2014,UA,Ukraine,29
 EE,Estonia,2014,PK,Pakistan,4
@@ -23213,6 +23229,7 @@ EE,Estonia,2014,KZ,Kazakhstan,1
 EE,Estonia,2014,SE,Sweden,1
 EE,Estonia,2014,TN,Tunisia,1
 EE,Estonia,2014,TR,Türkiye,1
+EE,Estonia,2015,RNC,Recognised non-citizens,737
 EE,Estonia,2015,RU,Russia,133
 EE,Estonia,2015,UA,Ukraine,19
 EE,Estonia,2015,NP,Nepal,2
@@ -23223,6 +23240,7 @@ EE,Estonia,2015,JO,Jordan,1
 EE,Estonia,2015,KZ,Kazakhstan,1
 EE,Estonia,2015,LV,Latvia,1
 EE,Estonia,2015,TR,Türkiye,1
+EE,Estonia,2016,RNC,Recognised non-citizens,1456
 EE,Estonia,2016,RU,Russia,244
 EE,Estonia,2016,UA,Ukraine,29
 EE,Estonia,2016,AM,Armenia,12
@@ -23242,6 +23260,7 @@ EE,Estonia,2016,FI,Finland,1
 EE,Estonia,2016,IQ,Iraq,1
 EE,Estonia,2016,KZ,Kazakhstan,1
 EE,Estonia,2016,US,United States,1
+EE,Estonia,2017,RNC,Recognised non-citizens,589
 EE,Estonia,2017,RU,Russia,224
 EE,Estonia,2017,UA,Ukraine,30
 EE,Estonia,2017,BY,Belarus,6
@@ -23261,6 +23280,7 @@ EE,Estonia,2017,LT,Lithuania,1
 EE,Estonia,2017,PK,Pakistan,1
 EE,Estonia,2017,SD,Sudan,1
 EE,Estonia,2017,TR,Türkiye,1
+EE,Estonia,2018,RNC,Recognised non-citizens,497
 EE,Estonia,2018,RU,Russia,199
 EE,Estonia,2018,UA,Ukraine,26
 EE,Estonia,2018,LV,Latvia,7
@@ -23287,6 +23307,7 @@ EE,Estonia,2018,RO,Romania,1
 EE,Estonia,2018,TM,Turkmenistan,1
 EE,Estonia,2018,UG,Uganda,1
 EE,Estonia,2018,UK,United Kingdom,1
+EE,Estonia,2019,RNC,Recognised non-citizens,483
 EE,Estonia,2019,RU,Russia,230
 EE,Estonia,2019,UA,Ukraine,33
 EE,Estonia,2019,GE,Georgia,5
@@ -23307,6 +23328,7 @@ EE,Estonia,2019,MD,Moldova,1
 EE,Estonia,2019,MK,North Macedonia,1
 EE,Estonia,2019,NG,Nigeria,1
 EE,Estonia,2019,TJ,Tajikistan,1
+EE,Estonia,2020,RNC,Recognised non-citizens,501
 EE,Estonia,2020,RU,Russia,198
 EE,Estonia,2020,UA,Ukraine,19
 EE,Estonia,2020,AM,Armenia,8
@@ -23326,6 +23348,7 @@ EE,Estonia,2020,CN,China,1
 EE,Estonia,2020,EG,Egypt,1
 EE,Estonia,2020,GE,Georgia,1
 EE,Estonia,2020,UZ,Uzbekistan,1
+EE,Estonia,2021,RNC,Recognised non-citizens,640
 EE,Estonia,2021,RU,Russia,298
 EE,Estonia,2021,UA,Ukraine,34
 EE,Estonia,2021,LV,Latvia,10
@@ -23353,6 +23376,7 @@ EE,Estonia,2021,PH,Philippines,1
 EE,Estonia,2021,PK,Pakistan,1
 EE,Estonia,2021,RO,Romania,1
 EE,Estonia,2021,SE,Sweden,1
+EE,Estonia,2022,RNC,Recognised non-citizens,377
 EE,Estonia,2022,RU,Russia,365
 EE,Estonia,2022,BY,Belarus,15
 EE,Estonia,2022,UA,Ukraine,10
@@ -23378,6 +23402,7 @@ EE,Estonia,2022,LT,Lithuania,1
 EE,Estonia,2022,PH,Philippines,1
 EE,Estonia,2022,PK,Pakistan,1
 EE,Estonia,2022,XK,Kosovo*,1
+EE,Estonia,2023,RNC,Recognised non-citizens,516
 EE,Estonia,2023,RU,Russia,467
 EE,Estonia,2023,BY,Belarus,17
 EE,Estonia,2023,UA,Ukraine,12
@@ -23406,6 +23431,7 @@ EE,Estonia,2023,RO,Romania,1
 EE,Estonia,2023,SE,Sweden,1
 EE,Estonia,2023,SR,Suriname,1
 EE,Estonia,2023,UK,United Kingdom,1
+EE,Estonia,2024,RNC,Recognised non-citizens,409
 EE,Estonia,2024,RU,Russia,201
 EE,Estonia,2024,BY,Belarus,23
 EE,Estonia,2024,PK,Pakistan,21
@@ -29664,6 +29690,7 @@ FI,Finland,2012,JP,Japan,2
 FI,Finland,2012,MN,Mongolia,2
 FI,Finland,2012,MZ,Mozambique,2
 FI,Finland,2012,NO,Norway,2
+FI,Finland,2012,RNC,Recognised non-citizens,2
 FI,Finland,2012,SL,Sierra Leone,2
 FI,Finland,2012,TG,Togo,2
 FI,Finland,2012,UG,Uganda,2
@@ -29801,6 +29828,7 @@ FI,Finland,2013,IE,Ireland,1
 FI,Finland,2013,MR,Mauritania,1
 FI,Finland,2013,MZ,Mozambique,1
 FI,Finland,2013,PA,Panama,1
+FI,Finland,2013,RNC,Recognised non-citizens,1
 FI,Finland,2013,SG,Singapore,1
 FI,Finland,2013,TD,Chad,1
 FI,Finland,2013,TT,Trinidad and Tobago,1
@@ -30181,6 +30209,7 @@ FI,Finland,2016,MZ,Mozambique,2
 FI,Finland,2016,NL,Netherlands,2
 FI,Finland,2016,NZ,New Zealand,2
 FI,Finland,2016,PT,Portugal,2
+FI,Finland,2016,RNC,Recognised non-citizens,2
 FI,Finland,2016,SI,Slovenia,2
 FI,Finland,2016,YE,Yemen,2
 FI,Finland,2016,ZW,Zimbabwe,2
@@ -30388,6 +30417,7 @@ FI,Finland,2018,LT,Lithuania,23
 FI,Finland,2018,IT,Italy,22
 FI,Finland,2018,EL,Greece,21
 FI,Finland,2018,IL,Israel,17
+FI,Finland,2018,RNC,Recognised non-citizens,16
 FI,Finland,2018,UG,Uganda,16
 FI,Finland,2018,CO,Colombia,15
 FI,Finland,2018,PE,Peru,14
@@ -30572,6 +30602,7 @@ FI,Finland,2019,SK,Slovakia,4
 FI,Finland,2019,IE,Ireland,3
 FI,Finland,2019,JM,Jamaica,3
 FI,Finland,2019,MY,Malaysia,3
+FI,Finland,2019,RNC,Recognised non-citizens,3
 FI,Finland,2019,SL,Sierra Leone,3
 FI,Finland,2019,UZ,Uzbekistan,3
 FI,Finland,2019,ZM,Zambia,3
@@ -38592,6 +38623,7 @@ IE,Ireland,2012,NA,Namibia,1
 IE,Ireland,2012,NE,Niger,1
 IE,Ireland,2012,NO,Norway,1
 IE,Ireland,2012,PY,Paraguay,1
+IE,Ireland,2012,RNC,Recognised non-citizens,1
 IE,Ireland,2012,SV,El Salvador,1
 IE,Ireland,2012,SZ,Eswatini,1
 IE,Ireland,2012,TM,Turkmenistan,1
@@ -38736,6 +38768,7 @@ IE,Ireland,2013,GW,Guinea-Bissau,1
 IE,Ireland,2013,HN,Honduras,1
 IE,Ireland,2013,MT,Malta,1
 IE,Ireland,2013,NE,Niger,1
+IE,Ireland,2013,RNC,Recognised non-citizens,1
 IE,Ireland,2013,SA,Saudi Arabia,1
 IE,Ireland,2013,SC,Seychelles,1
 IE,Ireland,2013,SG,Singapore,1
@@ -39037,6 +39070,7 @@ IE,Ireland,2015,NE,Niger,1
 IE,Ireland,2015,NR,Naoero,1
 IE,Ireland,2015,OM,Oman,1
 IE,Ireland,2015,PA,Panama,1
+IE,Ireland,2015,RNC,Recognised non-citizens,1
 IE,Ireland,2015,SA,Saudi Arabia,1
 IE,Ireland,2015,SE,Sweden,1
 IE,Ireland,2015,SR,Suriname,1
@@ -39179,6 +39213,7 @@ IE,Ireland,2016,GY,Guyana,1
 IE,Ireland,2016,KH,Cambodia,1
 IE,Ireland,2016,ML,Mali,1
 IE,Ireland,2016,MR,Mauritania,1
+IE,Ireland,2016,RNC,Recognised non-citizens,1
 IE,Ireland,2016,SA,Saudi Arabia,1
 IE,Ireland,2016,SB,Solomon Islands,1
 IE,Ireland,2016,SI,Slovenia,1
@@ -39453,6 +39488,7 @@ IE,Ireland,2018,KH,Cambodia,1
 IE,Ireland,2018,LC,Saint Lucia,1
 IE,Ireland,2018,LS,Lesotho,1
 IE,Ireland,2018,MM,Myanmar/Burma,1
+IE,Ireland,2018,RNC,Recognised non-citizens,1
 IE,Ireland,2018,RW,Rwanda,1
 IE,Ireland,2018,SN,Senegal,1
 IE,Ireland,2018,ST,São Tomé and Príncipe,1
@@ -44802,6 +44838,7 @@ LT,Lithuania,2019,EC,Ecuador,1
 LT,Lithuania,2019,JO,Jordan,1
 LT,Lithuania,2019,LB,Lebanon,1
 LT,Lithuania,2019,NG,Nigeria,1
+LT,Lithuania,2019,RNC,Recognised non-citizens,1
 LT,Lithuania,2019,TR,Türkiye,1
 LT,Lithuania,2019,UZ,Uzbekistan,1
 LT,Lithuania,2020,STLS,Stateless,45
@@ -46952,6 +46989,7 @@ LV,Latvia,2007,IN,India,1
 LV,Latvia,2007,NG,Nigeria,1
 LV,Latvia,2007,SL,Sierra Leone,1
 LV,Latvia,2007,TM,Turkmenistan,1
+LV,Latvia,2008,RNC,Recognised non-citizens,4077
 LV,Latvia,2008,RU,Russia,93
 LV,Latvia,2008,UA,Ukraine,24
 LV,Latvia,2008,BY,Belarus,13
@@ -46965,6 +47003,7 @@ LV,Latvia,2008,AZ,Azerbaijan,1
 LV,Latvia,2008,GE,Georgia,1
 LV,Latvia,2008,IN,India,1
 LV,Latvia,2008,LB,Lebanon,1
+LV,Latvia,2009,RNC,Recognised non-citizens,3092
 LV,Latvia,2009,RU,Russia,54
 LV,Latvia,2009,UA,Ukraine,41
 LV,Latvia,2009,STLS,Stateless,13
@@ -46981,6 +47020,7 @@ LV,Latvia,2009,EE,Estonia,1
 LV,Latvia,2009,FR,France,1
 LV,Latvia,2009,KZ,Kazakhstan,1
 LV,Latvia,2009,SD,Sudan,1
+LV,Latvia,2010,RNC,Recognised non-citizens,3517
 LV,Latvia,2010,RU,Russia,67
 LV,Latvia,2010,UA,Ukraine,34
 LV,Latvia,2010,BY,Belarus,10
@@ -46997,6 +47037,7 @@ LV,Latvia,2010,IL,Israel,1
 LV,Latvia,2010,JO,Jordan,1
 LV,Latvia,2010,UK,United Kingdom,1
 LV,Latvia,2010,UZ,Uzbekistan,1
+LV,Latvia,2011,RNC,Recognised non-citizens,2369
 LV,Latvia,2011,RU,Russia,49
 LV,Latvia,2011,UA,Ukraine,13
 LV,Latvia,2011,BY,Belarus,12
@@ -47010,6 +47051,7 @@ LV,Latvia,2011,GE,Georgia,1
 LV,Latvia,2011,IN,India,1
 LV,Latvia,2011,KG,Kyrgyzstan,1
 LV,Latvia,2011,PK,Pakistan,1
+LV,Latvia,2012,RNC,Recognised non-citizens,3610
 LV,Latvia,2012,RU,Russia,82
 LV,Latvia,2012,BY,Belarus,14
 LV,Latvia,2012,IE,Ireland,13
@@ -47037,6 +47079,7 @@ LV,Latvia,2012,SY,Syria,1
 LV,Latvia,2012,TM,Turkmenistan,1
 LV,Latvia,2012,TR,Türkiye,1
 LV,Latvia,2012,UY,Uruguay,1
+LV,Latvia,2013,RNC,Recognised non-citizens,2825
 LV,Latvia,2013,RU,Russia,71
 LV,Latvia,2013,UA,Ukraine,51
 LV,Latvia,2013,US,United States,23
@@ -47072,6 +47115,7 @@ LV,Latvia,2013,PT,Portugal,1
 LV,Latvia,2013,SK,Slovakia,1
 LV,Latvia,2013,TR,Türkiye,1
 LV,Latvia,2013,VE,Venezuela,1
+LV,Latvia,2014,RNC,Recognised non-citizens,1718
 LV,Latvia,2014,RU,Russia,109
 LV,Latvia,2014,UA,Ukraine,54
 LV,Latvia,2014,US,United States,25
@@ -47101,6 +47145,7 @@ LV,Latvia,2014,KG,Kyrgyzstan,1
 LV,Latvia,2014,NG,Nigeria,1
 LV,Latvia,2014,PK,Pakistan,1
 LV,Latvia,2014,UZ,Uzbekistan,1
+LV,Latvia,2015,RNC,Recognised non-citizens,1653
 LV,Latvia,2015,RU,Russia,70
 LV,Latvia,2015,UA,Ukraine,32
 LV,Latvia,2015,UK,United Kingdom,19
@@ -47132,6 +47177,7 @@ LV,Latvia,2015,KG,Kyrgyzstan,1
 LV,Latvia,2015,MX,Mexico,1
 LV,Latvia,2015,NO,Norway,1
 LV,Latvia,2015,PL,Poland,1
+LV,Latvia,2016,RNC,Recognised non-citizens,1361
 LV,Latvia,2016,UK,United Kingdom,130
 LV,Latvia,2016,RU,Russia,127
 LV,Latvia,2016,IE,Ireland,53
@@ -47179,6 +47225,7 @@ LV,Latvia,2016,PT,Portugal,1
 LV,Latvia,2016,RO,Romania,1
 LV,Latvia,2016,UZ,Uzbekistan,1
 LV,Latvia,2016,VE,Venezuela,1
+LV,Latvia,2017,RNC,Recognised non-citizens,1273
 LV,Latvia,2017,UK,United Kingdom,119
 LV,Latvia,2017,RU,Russia,116
 LV,Latvia,2017,US,United States,35
@@ -47226,6 +47273,7 @@ LV,Latvia,2017,PE,Peru,1
 LV,Latvia,2017,RO,Romania,1
 LV,Latvia,2017,UZ,Uzbekistan,1
 LV,Latvia,2017,VE,Venezuela,1
+LV,Latvia,2018,RNC,Recognised non-citizens,1214
 LV,Latvia,2018,RU,Russia,107
 LV,Latvia,2018,UK,United Kingdom,97
 LV,Latvia,2018,US,United States,29
@@ -47272,6 +47320,7 @@ LV,Latvia,2018,PE,Peru,1
 LV,Latvia,2018,SA,Saudi Arabia,1
 LV,Latvia,2018,SK,Slovakia,1
 LV,Latvia,2018,ZA,South Africa,1
+LV,Latvia,2019,RNC,Recognised non-citizens,1159
 LV,Latvia,2019,RU,Russia,120
 LV,Latvia,2019,UK,United Kingdom,117
 LV,Latvia,2019,US,United States,45
@@ -47317,6 +47366,7 @@ LV,Latvia,2019,TR,Türkiye,1
 LV,Latvia,2019,UZ,Uzbekistan,1
 LV,Latvia,2019,VN,Viet Nam,1
 LV,Latvia,2019,ZA,South Africa,1
+LV,Latvia,2020,RNC,Recognised non-citizens,738
 LV,Latvia,2020,RU,Russia,132
 LV,Latvia,2020,UK,United Kingdom,71
 LV,Latvia,2020,US,United States,23
@@ -47357,6 +47407,7 @@ LV,Latvia,2020,NL,Netherlands,1
 LV,Latvia,2020,PH,Philippines,1
 LV,Latvia,2020,RS,Serbia,1
 LV,Latvia,2020,SI,Slovenia,1
+LV,Latvia,2021,RNC,Recognised non-citizens,515
 LV,Latvia,2021,RU,Russia,95
 LV,Latvia,2021,UK,United Kingdom,82
 LV,Latvia,2021,US,United States,18
@@ -47405,6 +47456,7 @@ LV,Latvia,2021,SG,Singapore,1
 LV,Latvia,2021,SK,Slovakia,1
 LV,Latvia,2021,TR,Türkiye,1
 LV,Latvia,2021,VE,Venezuela,1
+LV,Latvia,2022,RNC,Recognised non-citizens,509
 LV,Latvia,2022,RU,Russia,170
 LV,Latvia,2022,UK,United Kingdom,79
 LV,Latvia,2022,UA,Ukraine,40
@@ -47455,6 +47507,7 @@ LV,Latvia,2022,MU,Mauritius,1
 LV,Latvia,2022,OM,Oman,1
 LV,Latvia,2022,PK,Pakistan,1
 LV,Latvia,2022,PT,Portugal,1
+LV,Latvia,2023,RNC,Recognised non-citizens,578
 LV,Latvia,2023,RU,Russia,218
 LV,Latvia,2023,UK,United Kingdom,75
 LV,Latvia,2023,US,United States,19
@@ -47491,6 +47544,7 @@ LV,Latvia,2023,SE,Sweden,1
 LV,Latvia,2023,TH,Thailand,1
 LV,Latvia,2023,TW,Taiwan,1
 LV,Latvia,2023,UZ,Uzbekistan,1
+LV,Latvia,2024,RNC,Recognised non-citizens,625
 LV,Latvia,2024,RU,Russia,182
 LV,Latvia,2024,UK,United Kingdom,78
 LV,Latvia,2024,US,United States,21
@@ -56668,6 +56722,7 @@ PL,Poland,2012,BE,Belgium,5
 PL,Poland,2012,CD,Democratic Republic of the Congo,5
 PL,Poland,2012,LY,Libya,5
 PL,Poland,2012,ML,Mali,5
+PL,Poland,2012,RNC,Recognised non-citizens,5
 PL,Poland,2012,AO,Angola,4
 PL,Poland,2012,AZ,Azerbaijan,4
 PL,Poland,2012,BO,Bolivia,4

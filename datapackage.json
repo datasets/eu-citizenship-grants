@@ -62,7 +62,7 @@
           {
             "name": "from_outside_eu",
             "type": "integer",
-            "description": "Of whom previously citizens of a non-EU country or stateless; blank where not available."
+            "description": "Of whom previously citizens of a non-EU country (stateless people and unknown citizenship are not included); blank where not available."
           },
           {
             "name": "notes",
@@ -103,7 +103,7 @@
           {
             "name": "previous_citizenship_code",
             "type": "string",
-            "description": "Code of the previous citizenship (ISO-style two-letter code; STLS stateless, UNK unknown)."
+            "description": "Code of the previous citizenship (ISO-style two-letter code; STLS stateless, UNK unknown, RNC recognised non-citizens)."
           },
           {
             "name": "previous_citizenship",
@@ -123,7 +123,7 @@
     {
       "name": "eu-total",
       "title": "EU countries granted a record 1.2 million citizenships in 2024",
-      "description": "People granted citizenship of an EU country each year, EU of 27, since 2008 (Eurostat).",
+      "description": "People granted citizenship of an EU country each year, EU of 27, since 2008 (Eurostat; no EU total for 2010).",
       "resources": [
         "citizenship-grants"
       ],
@@ -146,15 +146,24 @@
         ],
         "mark": {
           "type": "bar",
-          "color": "#0f766e"
+          "color": "#0f766e",
+          "width": 14
         },
         "encoding": {
           "x": {
             "field": "yr",
-            "type": "ordinal",
+            "type": "quantitative",
+            "scale": {
+              "domain": [
+                2007.5,
+                2024.5
+              ],
+              "nice": false
+            },
             "axis": {
               "title": null,
-              "labelAngle": 0
+              "format": "d",
+              "tickCount": 9
             }
           },
           "y": {

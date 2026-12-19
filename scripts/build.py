@@ -26,7 +26,7 @@ GEO = {
 SKIP_GEO = {"EU27_2007", "EU28"}
 FLAGS = {"b": "break in series", "e": "estimated", "p": "provisional"}
 TOTALS = {"TOTAL": "grants", "EU27_2020_FOR": "from_other_eu", "NEU27_2020_FOR": "from_outside_eu"}
-EXTRA = {"STLS", "UNK"}  # stateless, unknown; kept alongside country codes
+EXTRA = {"STLS", "UNK", "RNC"}  # stateless, unknown, recognised non-citizens (Latvia); kept alongside country codes
 
 
 def get(url):

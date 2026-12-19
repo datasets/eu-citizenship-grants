@@ -11,7 +11,7 @@ EU countries granted a record 1.18 million citizenships in 2024, up from 712,000
 - `data/citizenship-grants.csv`: one row per country per year: the number of people granted citizenship, and how many were previously citizens of another EU country or of a non-EU country (where available), with Eurostat's notes.
 - `data/grants-by-previous-citizenship.csv`: one row per granting country, year and previous citizenship, with the number of grants (zeros left out).
 
-Grants by previous citizenship do not always add up to the totals: some countries report only part of the breakdown, and historical groupings (such as the former Soviet Union) are left out of the detail file. Rules on who can become a citizen, and how fast, differ between countries and change over time; Germany, for example, eased its rules in 2024. The EU total counts people who became citizens of an EU country, including citizens of one EU country taking another's citizenship.
+Grants by previous citizenship do not always add up to the totals: some countries report only part of the breakdown, and historical groupings (such as the former Soviet Union) are left out of the detail file. The detail file keeps stateless people, unknown citizenship and Latvia's recognised non-citizens as separate rows. The EU series starts in 2008 and has no total for 2010. Rules on who can become a citizen, and how fast, differ between countries and change over time; Germany, for example, eased its rules in 2024. The EU total counts people who became citizens of an EU country, including citizens of one EU country taking another's citizenship.
 
 ## Source and licence
 
