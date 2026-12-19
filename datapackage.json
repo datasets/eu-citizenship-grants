@@ -146,7 +146,7 @@
         ],
         "mark": {
           "type": "bar",
-          "color": "#0f766e",
+          "color": "#111827",
           "width": 14
         },
         "encoding": {
