@@ -1,0 +1,183 @@
+{
+  "name": "eu-citizenship-grants",
+  "title": "Grants of Citizenship in European Countries since 1998",
+  "description": "EU countries granted a record 1.18 million citizenships in 2024, up from 712,000 in 2019; Syrians received the most (110,000), followed by Moroccans and Albanians, and Germany granted a record 289,000. The number of people granted citizenship each year in each European country since 1998, and by their previous citizenship, from Eurostat. Updated annually.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 (Eurostat reuse policy, Commission Decision 2011/833/EU)"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, Acquisition of citizenship by age group, sex and former citizenship (migr_acq)",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/migr_acq/default/table"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "name": "citizenship-grants",
+      "path": "data/citizenship-grants.csv",
+      "title": "Grants of citizenship by country and year",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "geo_code",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "geo_code",
+            "type": "string",
+            "description": "Eurostat geography code of the granting country (EL is Greece; EU27_2020 the EU of 27)."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Granting country or area."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "grants",
+            "type": "integer",
+            "description": "People granted citizenship in the year."
+          },
+          {
+            "name": "from_other_eu",
+            "type": "integer",
+            "description": "Of whom previously citizens of another EU country; blank where not available."
+          },
+          {
+            "name": "from_outside_eu",
+            "type": "integer",
+            "description": "Of whom previously citizens of a non-EU country or stateless; blank where not available."
+          },
+          {
+            "name": "notes",
+            "type": "string",
+            "description": "Eurostat's flags on the total: break in series, estimated, provisional."
+          }
+        ]
+      }
+    },
+    {
+      "name": "by-previous-citizenship",
+      "path": "data/grants-by-previous-citizenship.csv",
+      "title": "Grants of citizenship by previous citizenship",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "geo_code",
+          "year",
+          "previous_citizenship_code"
+        ],
+        "fields": [
+          {
+            "name": "geo_code",
+            "type": "string",
+            "description": "Eurostat geography code of the granting country."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Granting country or area."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year."
+          },
+          {
+            "name": "previous_citizenship_code",
+            "type": "string",
+            "description": "Code of the previous citizenship (ISO-style two-letter code; STLS stateless, UNK unknown)."
+          },
+          {
+            "name": "previous_citizenship",
+            "type": "string",
+            "description": "Previous citizenship, Eurostat's English name."
+          },
+          {
+            "name": "grants",
+            "type": "integer",
+            "description": "People granted citizenship who previously held this citizenship (zeros left out)."
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "eu-total",
+      "title": "EU countries granted a record 1.2 million citizenships in 2024",
+      "description": "People granted citizenship of an EU country each year, EU of 27, since 2008 (Eurostat).",
+      "resources": [
+        "citizenship-grants"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 300,
+        "transform": [
+          {
+            "filter": "datum.geo_code == 'EU27_2020'"
+          },
+          {
+            "calculate": "isDate(datum.year) ? utcyear(datum.year) : toNumber(datum.year)",
+            "as": "yr"
+          },
+          {
+            "calculate": "toNumber(datum.grants) / 1e6",
+            "as": "m"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#0f766e"
+        },
+        "encoding": {
+          "x": {
+            "field": "yr",
+            "type": "ordinal",
+            "axis": {
+              "title": null,
+              "labelAngle": 0
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "axis": {
+              "title": "Citizenships granted (millions)"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "yr",
+              "title": "Year"
+            },
+            {
+              "field": "grants",
+              "type": "quantitative",
+              "format": ",",
+              "title": "Grants"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
