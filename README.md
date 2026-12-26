@@ -15,7 +15,7 @@ Grants by previous citizenship do not always add up to the totals: some countrie
 
 ## Source and licence
 
-Eurostat, [Acquisition of citizenship by age group, sex and former citizenship (migr_acq)](https://ec.europa.eu/eurostat/databrowser/view/migr_acq/default/table), via the Eurostat dissemination API, with names from Eurostat's citizenship code list. Eurostat data may be reused free of charge with acknowledgement of the source, under CC BY 4.0 ([copyright notice](https://ec.europa.eu/eurostat/web/main/help/copyright-notice)); this package is also CC BY 4.0. Please credit Eurostat.
+Eurostat, [Acquisition of citizenship by age group, sex and former citizenship (migr_acq)](https://ec.europa.eu/eurostat/databrowser/view/migr_acq/default/table), via the Eurostat dissemination API, with names from Eurostat's citizenship code list. Eurostat data may be reused free of charge with acknowledgement of the source, under CC BY 4.0 ([copyright notice](https://ec.europa.eu/eurostat/web/main/help/copyright-notice)); this package is also CC BY 4.0. Please credit Eurostat. One exception: Eurostat's notice says data for countries outside the EU, the European Free Trade Association and the official candidates may not be reused for commercial purposes. Here that means the United Kingdom, Armenia, Belarus and Russia as granting countries.
 
 ## Upkeep
 
